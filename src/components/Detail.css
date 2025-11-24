@@ -1,0 +1,119 @@
+.detail {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.detail-error {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.detail-error h2 {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.detail-header {
+  margin-bottom: 30px;
+}
+
+.detail-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.detail-content h1 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.item-description {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.links-section {
+  margin-bottom: 30px;
+}
+
+.links-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.links-section ul {
+  list-style: none;
+}
+
+.links-section li {
+  margin-bottom: 8px;
+}
+
+.links-section a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.links-section a:hover {
+  text-decoration: underline;
+}
+
+.status-section {
+  margin-bottom: 30px;
+}
+
+.status-section h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.status-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.date-section {
+  margin-bottom: 30px;
+}
+
+.date-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.date-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 200px;
+}
+
+.notes-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.notes-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.notes-textarea:focus {
+  outline: none;
+  border-color: #007bff;
+}

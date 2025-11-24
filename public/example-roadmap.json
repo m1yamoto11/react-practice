@@ -1,0 +1,88 @@
+{
+  "title": "Изучение React",
+  "description": "Полная дорожная карта для изучения библиотеки React с нуля до продвинутого уровня",
+  "items": [
+    {
+      "id": "1",
+      "title": "Основы JavaScript",
+      "description": "Изучение основ JavaScript перед переходом к React: переменные, функции, объекты, массивы",
+      "links": [
+        "https://learn.javascript.ru/",
+        "https://developer.mozilla.org/ru/docs/Web/JavaScript"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Что такое React",
+      "description": "Понимание концепции React, виртуального DOM, компонентов",
+      "links": [
+        "https://react.dev/learn",
+        "https://ru.react.js.org/docs/getting-started.html"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "JSX синтаксис",
+      "description": "Изучение синтаксиса JSX, создание элементов, вставка выражений",
+      "links": [
+        "https://react.dev/learn/writing-markup-with-jsx"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Компоненты",
+      "description": "Создание функциональных компонентов, передача props",
+      "links": [
+        "https://react.dev/learn/your-first-component"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "State (состояние)",
+      "description": "Работа с состоянием компонентов с помощью useState хука",
+      "links": [
+        "https://react.dev/learn/state-a-components-memory"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Обработка событий",
+      "description": "Обработка пользовательских событий: клики, ввод текста, отправка форм",
+      "links": [
+        "https://react.dev/learn/responding-to-events"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Условный рендеринг",
+      "description": "Отображение компонентов в зависимости от условий",
+      "links": [
+        "https://react.dev/learn/conditional-rendering"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Списки и ключи",
+      "description": "Рендеринг списков элементов, использование ключей",
+      "links": [
+        "https://react.dev/learn/rendering-lists"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Effect хук",
+      "description": "Работа с побочными эффектами, жизненный цикл компонентов",
+      "links": [
+        "https://react.dev/learn/synchronizing-with-effects"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Формы",
+      "description": "Работа с формами, контролируемые компоненты",
+      "links": [
+        "https://react.dev/reference/react-dom/components/form"
+      ]
+    }
+  ]
+}

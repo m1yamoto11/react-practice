@@ -1,0 +1,62 @@
+{
+  "title": "React Development Roadmap",
+  "description": "Complete roadmap for learning React from basics to advanced concepts",
+  "items": [
+    {
+      "id": "1",
+      "title": "JavaScript Basics",
+      "description": "Master ES6+ features, async/await, and modern JavaScript concepts",
+      "links": [
+        {
+          "title": "MDN JavaScript Guide",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+        }
+      ]
+    },
+    {
+      "id": "2", 
+      "title": "React Fundamentals",
+      "description": "Learn JSX, components, props, and basic React concepts",
+      "links": [
+        {
+          "title": "React Official Tutorial",
+          "url": "https://react.dev/tutorial"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "State Management",
+      "description": "Understand useState, useEffect, and component state",
+      "links": [
+        {
+          "title": "React Hooks",
+          "url": "https://react.dev/reference/react"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "React Router",
+      "description": "Learn routing and navigation in React applications",
+      "links": [
+        {
+          "title": "React Router Docs",
+          "url": "https://reactrouter.com/"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Context API",
+      "description": "Global state management without external libraries",
+      "links": []
+    },
+    {
+      "id": "6",
+      "title": "Testing",
+      "description": "Unit and integration testing with Jest and React Testing Library",
+      "links": []
+    }
+  ]
+}
